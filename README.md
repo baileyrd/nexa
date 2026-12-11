@@ -4,6 +4,10 @@ Nexa is a local-first adaptive AI training tutor platform. Its architecture comb
 
 Nexa is not an avatar attached to a chatbot. The first v1 release is defined by a complete learner journey with durable progress and grounded instruction.
 
+## Capabilities
+
+- `adaptive-tutor`: Local-first adaptive AI tutor platform (in development)
+
 ## Current development state
 
 Nexa completed a tactical architecture/documentation rebaseline in August 2026 after identifying that strong local contract/conformance progress had outpaced parent architecture maturity and vertical product integration.
